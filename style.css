@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: black;
+}
+/* Navbar <a> */
+.link{
+    text-decoration: none;
+    color: white;
+    transition: .3s;
+    cursor: pointer;
+}
+.link:hover{
+    color: #C3F5FF;
+}
