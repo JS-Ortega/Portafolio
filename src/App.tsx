@@ -1,7 +1,7 @@
-import { Nav } from "./components/nav"
+import { AppRoute } from "./routes/appRoute"
 
 export const App = () =>{
   return (
-    <Nav/>
+    <AppRoute/>
   )
 }

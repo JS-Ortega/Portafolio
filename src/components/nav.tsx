@@ -2,7 +2,7 @@ import '../../style.css'
 
 import { FiCamera } from "react-icons/fi";
 import { AiOutlineCode } from "react-icons/ai";
-
+import { Link } from "react-router-dom";
 import { Colors } from "../assets/colors";
 import { Style } from "../assets/styles";
 import {Strings} from "../assets/strings"
@@ -15,18 +15,18 @@ export const Nav = () =>{
                     {Strings.DEVELOPER.toUpperCase()}
                 </div>
                 <div style={{ ...Style.container, gap: 60}}>
-                    <a className="link">
+                    <Link className="link" to={'/'}>
                         {Strings.HOME}
-                    </a>
-                    <a className="link">
+                    </Link>
+                    <Link className="link" to={'/experiencia'}>
                         {Strings.EXPERIENCE} 
-                    </a>
-                    <a className="link">
+                    </Link>
+                    <Link className="link" to={'/hardware'}>
                         {Strings.HARDWARE}
-                    </a>
-                    <a className="link">
+                    </Link>
+                    <Link className="link" to={'/fotografia'}>
                         {Strings.PHOTOGRAPHY}
-                    </a>
+                    </Link>
                 </div>
                 <div style={{display: 'flex', gap: 15}}>
                     <div style={{...Style.container, alignItems: 'center', gap: 15}}>
