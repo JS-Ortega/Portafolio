@@ -2,6 +2,8 @@ import { Nav } from '../../components/nav'
 
 export const Home = () => {
   return (
-    <Nav/>
+    <div>
+      Home Page
+    </div>
   )
 }

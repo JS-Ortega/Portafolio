@@ -1,20 +1,21 @@
-import '../../style.css'
+import { Link } from "react-router-dom";
 
 import { FiCamera } from "react-icons/fi";
 import { AiOutlineCode } from "react-icons/ai";
-import { Link } from "react-router-dom";
+
 import { Colors } from "../assets/colors";
-import { Style } from "../assets/styles";
 import {Strings} from "../assets/strings"
+
+import '../../style.css'
 
 export const Nav = () =>{
     return(     
-        <nav style={{backgroundColor:Colors.TERTIARY, padding: 5, borderBottom: '0.5px solid white'}}>
-            <div style={{...Style.container, alignItems: 'center', marginInline: 30}}>
+        <nav style={styles.nav}>
+            <div style={{...styles.container, alignItems: 'center', marginInline: 30}}>
                 <div style={{color: Colors.PRIMARY,}}>
                     {Strings.DEVELOPER.toUpperCase()}
                 </div>
-                <div style={{ ...Style.container, gap: 60}}>
+                <div style={{ ...styles.container, gap: 60}}>
                     <Link className="link" to={'/'}>
                         {Strings.HOME}
                     </Link>
@@ -28,26 +29,44 @@ export const Nav = () =>{
                         {Strings.PHOTOGRAPHY}
                     </Link>
                 </div>
-                <div style={{display: 'flex', gap: 15}}>
-                    <div style={{...Style.container, alignItems: 'center', gap: 15}}>
-                        <a style={Style.iconStyle}>
+                <div style={{...styles.container, gap: 15}}>
+                    <div style={{...styles.container, alignItems: 'center', gap: 15}}>
+                        <a style={styles.iconStyle}>
                             <FiCamera />
                         </a>
-                        <a style={Style.iconStyle}>
+                        <a style={styles.iconStyle}>
                             <AiOutlineCode />
                         </a>
                     </div>
-                    <button 
-                        style={{
-                            backgroundColor: Colors.PRIMARY,
-                            paddingInline: 20,
-                            paddingBlock:10,
-                            borderRadius: 1
-                        }}>
+                    <button style={styles.button}>
                         {Strings.CONTACT}
                     </button>
                 </div>
             </div>
         </nav>
     )
+};
+
+const styles = {
+    nav: {
+        backgroundColor:Colors.TERTIARY,
+        padding: 5,
+        borderBottom: '0.5px solid white'
+    },
+    container: {
+        display: 'flex',
+        justifyContent: 'space-between',
+    },
+    iconStyle: {
+        color: "#bfc7d5",
+        fontSize: "20px",
+        transition: "0.3s",
+        cursor: "pointer",
+    },
+    button: {
+        backgroundColor: Colors.PRIMARY,
+        paddingInline: 20,
+        paddingBlock:10,
+        borderRadius: 1
+    }
 };

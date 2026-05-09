@@ -1,7 +1,13 @@
-import { AppRoute } from "./routes/appRoute"
+import { Outlet } from "react-router-dom"
+import { Nav } from "./components/nav"
 
 export const App = () =>{
   return (
-    <AppRoute/>
+    <>
+      <Nav/>
+      <main>
+        <Outlet/>
+      </main>
+    </>   
   )
 }
