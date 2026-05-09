@@ -4,5 +4,8 @@ export const Strings = {
     HOME: 'Inicio',
     EXPERIENCE: 'Experiencia',
     HARDWARE: 'Hardware',
-    PHOTOGRAPHY: 'Fotografia'
+    PHOTOGRAPHY: 'Fotografia',
+    GITHUB: 'Github',
+    LINKEDIN: 'Linkedin',
+    INSTAGRAM: 'Instagram',
 }
