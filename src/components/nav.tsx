@@ -7,6 +7,7 @@ import { Colors } from "../assets/colors";
 import {Strings} from "../assets/strings"
 
 import '../../style.css'
+import { Button } from "./button";
 
 export const Nav = () =>{
     return(     
@@ -38,9 +39,12 @@ export const Nav = () =>{
                             <AiOutlineCode />
                         </a>
                     </div>
-                    <button style={styles.button}>
-                        {Strings.CONTACT}
-                    </button>
+                    <Button
+                        label={Strings.CONTACT}   
+                        color={Colors.SECONDARY}    
+                        onClick={() => console.log('Hola mundo')}       
+                        isOutline= {false}  
+                    />
                 </div>
             </div>
         </nav>
